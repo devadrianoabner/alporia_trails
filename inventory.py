@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+
+
+class Inventory(Entity):
+    def __init__(self, type: type = None,
+                 capacity: int = 0,
+                 permission: bool = False,
+                 timed: bool = False,
+                 time: int = 0) -> None:
+        self._type = type
+        self._capacity = capacity
+        self._permission = permission
+        self._timed = timed
+        self._time = time
+
+    def set_capacity(self, valor: int) -> None:
+        self._capacity += valor

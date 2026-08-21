@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from entity import Entity
+from src.entity import Entity
 
 
 class Inventory(Entity):

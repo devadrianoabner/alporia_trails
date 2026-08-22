@@ -57,8 +57,8 @@ def press_valid(valids: list[str]) -> str:
         while True:
             if msvcrt.kbhit():
                 key = msvcrt.getch()
-                if key == b'\r':
-                    break
+                if key in valids:
+                    return key
             time.sleep(0.01)
     else:
         fd = sys.stdin.fileno()
@@ -122,8 +122,11 @@ def show_trasition_screen() -> None:
 
 
                                                ＡＬＰＯＲＩＡ  ＴＡＬＥＳ
-\n\n\n
-    """
+
+
+
+
+   """
     print(game_name)
 
 
@@ -145,23 +148,23 @@ def show_menu_screen() -> int:
     option_1 = r"""
 
 
-                        １－ｎｅｗ ｇａｍｅ
+                        1－ｎｅｗ ｇａｍｅ
 
 """
     option_2 = r"""
-                        ２－ｌｏａｄ ｓａｖｅ
+                        2－ｌｏａｄ ｓａｖｅ
 
 """
     option_3 = r"""
-                        ３－ｌｏｒｅ
+                        3－ｌｏｒｅ
 
 """
     option_4 = r"""
-                        ４－ｃｒｅｄｉｔｓ
+                        4－ｃｒｅｄｉｔｓ
 
 """
     option_5 = r"""
-                        ５－ｅｘｉｔ
+                        5－ｅｘｉｔ
 
 """
     print(title)
@@ -188,11 +191,12 @@ def state_start_game() -> int:
     option_1 = r"""
     
     
-                            １－ｎｅｗ ｇａｍｅ
+                            1－ｎｅｗ ｇａｍｅ
     
     """
     option_2 = r"""
-                            ２－ｂａｃｋ ｔｏ ｍｅｎｕ
+                                                  ｅｎｔｅｒ  
+                                            ｂａｃｋ  ｔｏ  ｍｅｎｕ
 
 
 
@@ -203,7 +207,7 @@ def state_start_game() -> int:
     print(option_1)
     time.sleep(0.25)
     print(option_2)
-    choice = press_valid(['1', '2'])
+    choice = press_valid(['1', '\r', '\n'])
     return choice
 
 
@@ -216,23 +220,24 @@ def show_saves_list() -> int:
     option_1 = r"""
     
     
-                            １－  ｅｍｐｔｙ
+                            1－  ｅｍｐｔｙ
     
     """
     option_2 = r"""
-                            ２－  ｅｍｐｔｙ
+                            2－  ｅｍｐｔｙ
     """
 
     option_3 = r"""
-                            ３－  ｅｍｐｔｙ
+                            3－  ｅｍｐｔｙ
 
     """
     option_4 = r"""
-                            ４－  ｅｍｐｔｙ
+                            4－  ｅｍｐｔｙ
 
     """
     option_5 = r"""
-                            ５－  ｅｍｐｔｙ
+                                                  ｅｎｔｅｒ  
+                                            ｂａｃｋ  ｔｏ  ｍｅｎｕ
     """
     print(title)
     time.sleep(0.25)
@@ -244,7 +249,7 @@ def show_saves_list() -> int:
     print(option_4)
     time.sleep(0.25)
     print(option_5)
-    choice = press_valid(['1', '2', '3', '4', '5'])
+    choice = press_valid(['1', '2', '3', '4', '\r', '\n'])
     return choice
 
 
@@ -257,34 +262,99 @@ def show_lore_page() -> int:
     option_1 = r"""
     
     
-                            １－ ｔｈｅ ｂｅｇｉｎｎｉｎｇ
+                            1－ ｔｈｅ ｂｅｇｉｎｎｉｎｇ
     
     """
     exit = r"""
-                            ｅｎｔｅｒ  
-                      ｂａｃｋ  ｔｏ  ｍｅｎｕ
+                                                  ｅｎｔｅｒ  
+                                            ｂａｃｋ  ｔｏ  ｍｅｎｕ
     """
     print(title)
     time.sleep(0.25)
     print(option_1)
     time.sleep(0.25)
     print(exit)
-    choice = press_valid(['1', '2', '3', '4', '5'])
+    choice = press_valid(['1', '\n', '\r'])
+    return choice
+
+
+def show_credits_screen() -> str:
+    clear()
+    time.sleep(0.25)
+    title = r"""
+                                            ＡＬＰＯＲＩＡ  ＴＡＬＥＳ
+    """
+    option_1 = r"""
+    
+    
+                                                Em construção
+    
+    """
+    option_2 = r"""
+                           
+                                                  ｅｎｔｅｒ  
+                                            ｂａｃｋ  ｔｏ  ｍｅｎｕ
+
+
+
+
+    """
+    print(title)
+    time.sleep(0.25)
+    print(option_1)
+    time.sleep(0.25)
+    print(option_2)
+    choice = press_valid(['\n', '\r'])
+    return choice
+
+
+def ask_to_exit() -> str:
+    clear()
+    time.sleep(0.25)
+    title = r"""
+                                            ＡＬＰＯＲＩＡ  ＴＡＬＥＳ
+    """
+    option_1 = r"""
+    
+    
+                                        Ｐｒｅｓｓ  ｅｓｃ  ｆｏｒ  ｓａｖｅ  
+                                                 ａｎｄ  ｅｘｉｔ
+    
+    """
+    option_2 = r"""
+                           
+                                                  ｅｎｔｅｒ  
+                                            ｂａｃｋ  ｔｏ  ｍｅｎｕ
+
+
+
+
+    """
+    print(title)
+    time.sleep(0.25)
+    print(option_1)
+    time.sleep(0.25)
+    print(option_2)
+    choice = press_valid(['1', '\x1b'])
     return choice
 
 
 def std_state(key: str) -> str:
     if key == '1':
-        state_start_game()
+        return state_start_game()
     if key == '2':
-        show_saves_list()
+        return show_saves_list()
     if key == '3':
-        show_lore_page()
+        return show_lore_page()
+    if key == '4':
+        return show_credits_screen()
+    if key == '5':
+        return ask_to_exit()
 
 
 if __name__ == "__main__":
     with block_signals():
         initializing_game()
         press_enter()
-        show_menu_screen()
-        std_state()
+        choice = show_menu_screen()
+        std_state(choice)

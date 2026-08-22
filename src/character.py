@@ -7,8 +7,8 @@ class Character(Entity):
                  name: str = "Unknown character",
                  entity_type: str = "Unknown type",
                  entity_id: str = None,
-                 seed: dict = (None, None),
-                 attributes: dict = (None, None)) -> None:
+                 seed: dict = None,
+                 attributes: dict = None) -> None:
         super().__init__(name, entity_type, entity_id)
         self._seed = seed
         self._attributes = attributes

@@ -1,0 +1,46 @@
+{
+  "common": {
+    "back_to_menu": "esc - menu inicial"
+  },
+  "screens": {
+    "menu": {
+      "option_1": "1 - nova aventura",
+      "option_2": "2 - carregar jogo",
+      "option_3": "3 - lore",
+      "option_4": "4 - opções",
+      "option_5": "5 - fechar o jogo"
+    },
+    "start_game": {
+      "option_1": "1 - novo jogo",
+      "option_2": "esc - menu inicial"
+    },
+    "saves": {
+      "slot_1": "1 - disponível",
+      "slot_2": "2 - disponível",
+      "slot_3": "3 - disponível",
+      "slot_4": "4 - disponível"
+    },
+    "config": {
+    "option_1": "1 - idioma",
+    "option_2": "2 - créditos",
+    "back": "esc - voltar",
+    "credits_body": "Estamos trabalhando nisso ;D"
+    },
+    "exit": {
+      "confirm": "esc - sair e salvar"
+    },
+    "lore": {
+      "stories": [
+        {
+          "id": 0,
+          "title": "A chegada",
+          "unlocked": true,
+          "pages": ["Você sentou em uma cadeira, apertou alguns botões e apareceu aqui. Esse é um novo mundo, que agora, você faz parte dele"]
+        }
+      ]
+    }
+  },
+  "dialogues": {},
+  "abilities": {},
+  "status_messages": {}
+}

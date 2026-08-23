@@ -1,0 +1,40 @@
+{
+  "common": {
+    "back_to_menu": "enter - back to menu"
+  },
+  "screens": {
+    "menu": {
+      "option_1": "1 - new game",
+      "option_2": "2 - load save",
+      "option_3": "3 - lore",
+      "option_4": "4 - credits",
+      "option_5": "5 - exit"
+    },
+    "start_game": {
+      "option_1": "1 - new game",
+      "option_2": "esc - back to menu"
+    },
+    "saves": {
+      "slot_1": "1 - empty"
+    },
+    "credits": {
+      "body": "Under construction"
+    },
+    "exit": {
+      "confirm": "esc - save and exit"
+    },
+    "lore": {
+      "stories": [
+        {
+          "id": 0,
+          "title": "The Beginning",
+          "unlocked": true,
+          "pages": ["Long ago, in forgotten lands..."]
+        }
+      ]
+    }
+  },
+  "dialogues": {},
+  "abilities": {},
+  "status_messages": {}
+}

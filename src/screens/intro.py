@@ -16,9 +16,10 @@ def show_title_screen() -> None:
 def show_trasition_screen() -> None:
     clear()
     language_options = arts["language"]
-    print(language_options["option_1"])
+    print("Ａｌｐｏｒｉａ  Ｔａｌｅｓ".center(90))
+    print("1 － Ｐｏｒｔｕｇｕｓ ｄｏ Ｂｒａｓｉｌ".center(90))
     time.sleep(0.15)
-    print(language_options["option_2"])
+    print("2 － Ｅｎｇｌｉｓｈ".center(90))
     time.sleep(0.15)
     print(language_options["option_3"])
 

@@ -1,5 +1,5 @@
-from src.terminal.input import press_valid
 from src.terminal.display import clear, push_down
+from src.terminal.input import press_valid
 from src.data.loader import initial
 import time
 
@@ -19,17 +19,18 @@ def show_trasition_screen() -> None:
     name = initial["initial_screen"]
     push_down(2)
     print(name["title"].center(45))
-    push_down(1)
-    print(name["sub_title"].center(5))
-    print(name["login_42"].center(5))
     push_down(6)
     print(language_options["option_1"].center(40))
     push_down(2)
     time.sleep(0.15)
     print(language_options["option_2"].center(50))
-    push_down(15)
+    push_down(10)
+    print(name["sub_title"].center(57))
+    print(name["login_42"].center(57))
+    push_down(2)
     time.sleep(0.15)
-    print(language_options["option_3"])
+    print(language_options["option_3"].center(45))
+    press_valid(['\n', '\r'])
 
 
 def initializing_game() -> None:
@@ -38,4 +39,6 @@ def initializing_game() -> None:
     show_title_screen()
     time.sleep(2.5)
     show_trasition_screen()
-    press_valid(['\r', '\n'])
+
+
+choice = show_title_screen

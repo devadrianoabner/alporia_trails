@@ -1,6 +1,6 @@
 from src.terminal.display import clear, push_down
 from src.dispatch import dispatch
-from src.data.loader import texts
+from src.data.loader import get_texts
 import time
 import sys
 
@@ -23,6 +23,7 @@ def fisrt_history_placeholder() -> None:
 
 def show_menu_screen() -> int:
     clear()
+    texts = get_texts()
     menu_texts = texts["screens"]["menu"]
     name = texts["common"]
     push_down(2)
@@ -54,6 +55,7 @@ def show_menu_screen() -> int:
 
 def state_start_game() -> int:
     clear()
+    texts = get_texts()
     time.sleep(0.15)
     start_game_texts = texts["screens"]["start_game"]
     name = texts["common"]
@@ -72,6 +74,7 @@ def state_start_game() -> int:
 
 def show_saves_list() -> int:
     clear()
+    texts = get_texts()
     time.sleep(0.15)
     saves_texts = texts["screens"]["saves"]
     name = texts["common"]
@@ -98,6 +101,7 @@ def show_saves_list() -> int:
 
 def show_lore_page() -> int:
     clear()
+    texts = get_texts()
     time.sleep(0.15)
     lore_texts = texts["screens"]["lore"]
     name = texts["common"]
@@ -116,6 +120,7 @@ def show_lore_page() -> int:
 
 def show_setting_screen() -> str:
     clear()
+    texts = get_texts()
     time.sleep(0.15)
     settings_texts = texts["screens"]["config"]
     name = texts["common"]
@@ -124,21 +129,19 @@ def show_setting_screen() -> str:
     push_down(5)
     print(settings_texts["option_1"].center(50))
     push_down(2)
-
     time.sleep(0.15)
     print(settings_texts["option_2"].center(50))
     push_down(2)
     time.sleep(0.15)
-
     print(settings_texts["option_3"].center(50))
     push_down(2)
-
     actions = {'\x1b': show_menu_screen}
     dispatch(actions)
 
 
 def ask_to_exit():
     clear()
+    texts = get_texts()
     time.sleep(0.15)
     exit_texts = texts["screens"]["exit"]
     name = texts["common"]
@@ -151,7 +154,6 @@ def ask_to_exit():
     push_down(2)
     print(exit_texts["option_2"].center(50))
     push_down(5)
-
     actions = {'1': save_and_exit_placeholder,
                '\x1b': show_menu_screen}
     dispatch(actions)

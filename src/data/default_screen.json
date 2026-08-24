@@ -1,12 +1,12 @@
 {
     "initial_screen": {
-        "title":			"Alporia Tales",
-        "sub_title":		"Created by Adriano Abner",
+        "title":			"Ａｌｐｏｒｉａ Ｔａｌｅｓ",
+        "sub_title":		"Created by: Adriano Abner",
         "login_42":			"login: adrianda"
   },
     "language": {
-        "option_1":			"1 - Português do Brasil",
-        "option_2":			"2 - english",
-        "option_3":			"Aperte enter"
+        "option_1":			"1 － Ｐｏｒｔｕｇｕêｓ ｄｏ Ｂｒａｓｉｌ",
+        "option_2":			"2  －  ｅｎｇｌｉｓｈ",
+        "option_3":			"Ａｐｅｒｔｅ  ｅｎｔｅｒ"
   }
 }

@@ -1,46 +1,46 @@
 {
   "common": {
-    "back_to_menu": "esc - menu inicial"
+    "game_name": "Ａｌｐｏｒｉａ Ｔａｌｅｓ"
   },
   "screens": {
     "menu": {
-        "option_1":			"1 - nova aventura",
-        "option_2":			"2 - carregar jogo",
-        "option_3":			"3 - lore",
-        "option_4":			"4 - opções",
-        "option_5":			"5 - fechar o jogo"
+        "option_1":			"1 － ｎｏｖａ ａｖｅｎｔｕｒａ",
+        "option_2":			"2 － ｃａｒｒｅｇａｒ ｊｏｇｏ",
+        "option_3":			"3 － ｌｏｒｅ",
+        "option_4":			"4 － ｃｏｎｆｉｇ",
+        "option_5":			"5 － ｆｅｃｈａｒ ｏ ｊｏｇｏ"
     },
     "start_game": {
-        "option_1":			"1 - novo jogo",
-        "option_2":			"esc - menu inicial"
+        "option_1":			"1 －  ｎｏｖｏ ｊｏｇｏ",
+        "option_2":			"ｅｓｃ － ｍｅｎｕ ｉｎｉｃｉａｌ"
     },
     "saves": {
-        "slot_1":			"1 - disponível",
-        "slot_2":			"2 - disponível",
-        "slot_3":			"3 - disponível",
-        "slot_4":			"4 - disponível",
-        "option_1":			"esc - menu inicial"
+        "slot_1":			"1 － ｖａｚｉｏ",
+        "slot_2":			"2 － ｖａｚｉｏ",
+        "slot_3":			"3 － ｖａｚｉｏ",
+        "slot_4":			"4 － ｖａｚｉｏ",
+        "option_1":		"ｅｓｃ － ｍｅｎｕ ｉｎｉｃｉａｌ"
     },
     "config": {
-        "option_1":			"1 - idioma",
-        "option_2":			"2 - créditos",
-        "option_3":			"esc - voltar",
+        "option_1":			"1 － ｉｄｉｏｍａ",
+        "option_2":			"2 － ｃｒｄｉｔｏｓ",
+        "option_3":			"ｅｓｃ － ｖｏｌｔａｒ",
         "credits_body":		"Estamos trabalhando nisso ;D"
     },
     "exit": {
-        "option_1":			"1 - sair e salvar",
-		"option_2":			"esc - menu inicial"
+        "option_1":			"1 － ｓａｉｒ ｅ ｓａｌｖａｒ",
+		"option_2":			"ｅｓｃ － ｍｅｎｕ ｉｎｉｃｉａｌ"
     },
     "lore": {
     	"stories": [
         	{
         	"id": 0,
-        	"title_1":		"1 - A chegada",
+        	"title_1":		"1 － Ａ ｃｈｅｇａｄａ",
         	"unlocked": true,
         	"pages": ["Você sentou em uma cadeira, apertou alguns botões e apareceu aqui. Esse é um novo mundo, que agora, você faz parte dele"]
         	}
       ],
-    	"option_1":			"esc - menu inicial"
+    	"option_1":			"ｅｓｃ － ｍｅｎｕ ｉｎｉｃｉａｌ"
     }
   },
 	"dialogues": {},

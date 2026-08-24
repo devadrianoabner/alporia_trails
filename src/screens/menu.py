@@ -1,4 +1,4 @@
-from src.terminal.display import clear
+from src.terminal.display import clear, push_down
 from src.dispatch import dispatch
 from src.data.loader import texts
 import time
@@ -24,15 +24,24 @@ def fisrt_history_placeholder() -> None:
 def show_menu_screen() -> int:
     clear()
     menu_texts = texts["screens"]["menu"]
-    print(menu_texts["option_1"])
+    name = texts["common"]
+    push_down(2)
+    print(name["game_name"].center(45))
+    push_down(5)
+    print(menu_texts["option_1"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(menu_texts["option_2"])
+    print(menu_texts["option_2"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(menu_texts["option_3"])
+    print(menu_texts["option_3"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(menu_texts["option_4"])
+    print(menu_texts["option_4"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(menu_texts["option_5"])
+    print(menu_texts["option_5"].center(50))
+    push_down(5)
     actions = {
                '1': state_start_game,
                '2': show_saves_list,
@@ -47,9 +56,15 @@ def state_start_game() -> int:
     clear()
     time.sleep(0.15)
     start_game_texts = texts["screens"]["start_game"]
-    print(start_game_texts["option_1"])
+    name = texts["common"]
+    push_down(2)
+    print(name["game_name"].center(45))
+    push_down(5)
+    print(start_game_texts["option_1"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(start_game_texts["option_2"])
+    print(start_game_texts["option_2"].center(50))
+    push_down(2)
     actions = {'1': start_new_game_placeholder,
                '\x1b': show_menu_screen}
     dispatch(actions)
@@ -59,15 +74,24 @@ def show_saves_list() -> int:
     clear()
     time.sleep(0.15)
     saves_texts = texts["screens"]["saves"]
-    print(saves_texts["slot_1"])
+    name = texts["common"]
+    push_down(2)
+    print(name["game_name"].center(45))
+    push_down(5)
+    print(saves_texts["slot_1"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(saves_texts["slot_2"])
+    print(saves_texts["slot_2"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(saves_texts["slot_3"])
+    print(saves_texts["slot_3"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(saves_texts["slot_4"])
+    print(saves_texts["slot_4"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(saves_texts["option_1"])
+    print(saves_texts["option_1"].center(50))
+    push_down(2)
     actions = {'\x1b': show_menu_screen}
     dispatch(actions)
 
@@ -76,10 +100,15 @@ def show_lore_page() -> int:
     clear()
     time.sleep(0.15)
     lore_texts = texts["screens"]["lore"]
-    print(lore_texts["stories"][0]["title_1"])
+    name = texts["common"]
+    push_down(2)
+    print(name["game_name"].center(45))
+    push_down(5)
+    print(lore_texts["stories"][0]["title_1"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(lore_texts["option_1"])
-    print()
+    print(lore_texts["option_1"].center(50))
+    push_down(3)
     actions = {'1': fisrt_history_placeholder,
                '\x1b': show_menu_screen}
     dispatch(actions)
@@ -89,11 +118,21 @@ def show_setting_screen() -> str:
     clear()
     time.sleep(0.15)
     settings_texts = texts["screens"]["config"]
-    print(settings_texts["option_1"])
+    name = texts["common"]
+    push_down(2)
+    print(name["game_name"].center(45))
+    push_down(5)
+    print(settings_texts["option_1"].center(50))
+    push_down(2)
+
     time.sleep(0.15)
-    print(settings_texts["option_2"])
+    print(settings_texts["option_2"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(settings_texts["option_3"])
+
+    print(settings_texts["option_3"].center(50))
+    push_down(2)
+
     actions = {'\x1b': show_menu_screen}
     dispatch(actions)
 
@@ -102,9 +141,17 @@ def ask_to_exit():
     clear()
     time.sleep(0.15)
     exit_texts = texts["screens"]["exit"]
-    print(exit_texts["option_1"])
+    name = texts["common"]
+    push_down(2)
+    print(name["game_name"].center(45))
+    push_down(5)
+    print(exit_texts["option_1"].center(50))
+    push_down(2)
     time.sleep(0.15)
-    print(exit_texts["option_2"])
+    push_down(2)
+    print(exit_texts["option_2"].center(50))
+    push_down(5)
+
     actions = {'1': save_and_exit_placeholder,
                '\x1b': show_menu_screen}
     dispatch(actions)

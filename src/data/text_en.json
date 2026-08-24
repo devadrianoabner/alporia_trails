@@ -1,40 +1,49 @@
 {
   "common": {
-    "back_to_menu": "enter - back to menu"
+    "game_name": "Ａｌｐｏｒｉａ Ｔａｌｅｓ"
   },
   "screens": {
     "menu": {
-      "option_1": "1 - new game",
-      "option_2": "2 - load save",
-      "option_3": "3 - lore",
-      "option_4": "4 - credits",
-      "option_5": "5 - exit"
+      "option_1": "1 －  ｎｅｗ  ｇａｍｅ",
+      "option_2": "2 －  ｌｏａｄ  ｓａｖｅ",
+      "option_3": "3 －  ｌｏｒｅ",
+      "option_4": "4 －  ｓｅｔｔｉｎｇｓ",
+      "option_5": "5 －  ｅｘｉｔ"
     },
     "start_game": {
-      "option_1": "1 - new game",
-      "option_2": "esc - back to menu"
+      "option_1": "1 －  ｎｅｗ  ｇａｍｅ",
+      "option_2": "ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ"
     },
     "saves": {
-      "slot_1": "1 - empty"
+        "slot_1":			"1 － ｅｍｐｔｙ",
+        "slot_2":			"2 － ｅｍｐｔｙ",
+        "slot_3":			"3 － ｅｍｐｔｙ",
+        "slot_4":			"4 － ｅｍｐｔｙ",
+        "option_1":		"ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ"
     },
-    "credits": {
-      "body": "Under construction"
+    "config": {
+        "option_1":			"1 －  ｌａｎｇｕａｇｅ",
+        "option_2":			"2 －  ｃｒｅｄｉｔｓ",
+        "option_3":			"ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ",
+        "credits_body":		"Estamos trabalhando nisso ;D"
     },
     "exit": {
-      "confirm": "esc - save and exit"
+        "option_1":			"1 － ｓａｉｒ ｅ ｓａｌｖａｒ",
+		"option_2":			"ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ"
     },
     "lore": {
-      "stories": [
-        {
-          "id": 0,
-          "title": "The Beginning",
-          "unlocked": true,
-          "pages": ["Long ago, in forgotten lands..."]
-        }
-      ]
+    	"stories": [
+        	{
+        	"id": 0,
+        	"title_1":		"1 － Ｔｈｅ ｐａｓｓａｇｅ",
+        	"unlocked": true,
+        	"pages": ["You sat in a chair, pressed a few buttons, and appeared here. This is a new world—one that you are now a part of."]
+        	}
+      ],
+    	"option_1":			"ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ"
     }
   },
-  "dialogues": {},
-  "abilities": {},
+	"dialogues": {},
+	"abilities": {},
   "status_messages": {}
 }

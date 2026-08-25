@@ -41,6 +41,15 @@
         	}
       ],
     	"option_1":			"ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ"
+    },
+    "language": {
+        "option_1":			"1 － Ｐｏｒｔｕｇｕêｓ ｄｏ Ｂｒａｓｉｌ",
+        "option_2":			"2 － ｅｎｇｌｉｓｈ",
+        "option_3":			"ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ"
+    },
+    "credits": {
+        "option_1":			"Créditos aqui",
+        "option_2":			"ｅｓｃ － ｂａｃｋ ｔｏ ｍｅｎｕ"
     }
   },
 	"dialogues": {},

@@ -1,6 +1,9 @@
 from src.terminal.display import clear, push_down
-from src.terminal.input import press_valid
+from src.data.loader import load_language
 from src.data.loader import initial
+from src.dispatch import dispatch
+from src.screens.menu import show_menu_screen
+from typing import Callable
 import time
 
 with open("src/img/titulo_unicode.txt", "r", encoding="utf-8") as f:
@@ -13,7 +16,7 @@ def show_title_screen() -> None:
     time.sleep(0.25)
 
 
-def show_trasition_screen() -> None:
+def show_trasition_screen(on_finish: Callable) -> None:
     clear()
     language_options = initial["language"]
     name = initial["initial_screen"]
@@ -30,7 +33,21 @@ def show_trasition_screen() -> None:
     push_down(2)
     time.sleep(0.15)
     print(language_options["option_3"].center(45))
-    press_valid(['\n', '\r'])
+
+    def select_pt_br():
+        load_language("pt_br")
+        on_finish()
+
+    def select_en():
+        load_language("en")
+        on_finish()
+
+    actions = {
+        '1': select_pt_br,
+        '2': select_en,
+        '\x1b': on_finish,
+    }
+    dispatch(actions)
 
 
 def initializing_game() -> None:
@@ -38,7 +55,4 @@ def initializing_game() -> None:
     time.sleep(0.30)
     show_title_screen()
     time.sleep(2.5)
-    show_trasition_screen()
-
-
-choice = show_title_screen
+    show_trasition_screen(show_menu_screen)

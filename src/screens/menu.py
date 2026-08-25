@@ -1,6 +1,8 @@
 from src.terminal.display import clear, push_down
 from src.dispatch import dispatch
 from src.data.loader import get_texts
+from src.screens.settings import show_language_screen
+from src.screens.credits import show_credit_screen
 import time
 import sys
 
@@ -135,7 +137,17 @@ def show_setting_screen() -> str:
     time.sleep(0.15)
     print(settings_texts["option_3"].center(50))
     push_down(2)
-    actions = {'\x1b': show_menu_screen}
+
+    def go_to_language():
+        show_language_screen(show_setting_screen)
+
+    def go_to_credits():
+
+        show_credit_screen(show_setting_screen)
+
+    actions = {'1': go_to_language,
+               '2': go_to_credits,
+               '\x1b': show_menu_screen}
     dispatch(actions)
 
 
